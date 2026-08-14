@@ -1,2 +1,1 @@
-# first-collage-coding
-firsd collage coding
+it's my first collage coding
